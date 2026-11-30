@@ -2,21 +2,26 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Resume</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0"
+    <title> My Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
+        <p id="time-greeting"></p>
         <h1>Jolyssa Cortez</h1>
-        <img src="images/DSCF0036 - Copy.jpg" alt="Professional photo of Jolyssa Cortez" width="200">
+        <img class= "profile-photo" src="images/DSCF0036 - Copy.jpg" alt="Professional photo of Jolyssa Cortez" width="200">
         <p>Professional Resume</p>
         <nav>
             <a href="index.html">Home</a>
             <a href="hobbies.html">Hobbies</a>
             <a href="contact.html">Contact</a>
         </nav>
+        <button id="dark-mode-toggle">Turn On Dark Mode</button>
     </header>
     <main>
-        <section>
+        <section class="intro">
             <h2>Summary/Objective</h2>
             <p>
                 Motivated and dependable food service professional with experience 
@@ -25,7 +30,7 @@
                 contributing to any organization through leadership, teamwork and efficiency.
             </p>
         </section>
-        <section>
+        <section class="skills">
             <h2>Education</h2>
             <p>
                 College Student<br>
@@ -74,7 +79,61 @@
                  <li>Developed strong leadership and management experience.</li>
             </ul>
         </section>
+<!-- B4: Interactive SKills List-->
+ <section id="skills-list-section">
+    <h2> Skills I want to learn</h2>
+
+    <p>Add a skill you'd like to learn!</p>
+
+    <input
+    type="text"
+    id="skill-input"
+    placeholder="Enter a skill..."
+    >
+    <button id="add-skill-button">Add Skill</button>
+    
+    <p id="skill-message"></p>
+
+    <ul id="skill-list"></ul>
+ </section>
 </main>
+<!-- CSS Grid portfolio gallery-->
+ <section class="project-gallery">
+    <h2>My Portfolio Highlights</h2>
+
+    <div class="project-grid">
+        <article class="project-card">
+            <p>
+                Experience in food service management,
+                daily operations, and customer service.
+            </p>
+        </article>
+
+        <article class="project-card">
+            <h3>Education</h3>
+            <p>
+                College coursework in business,
+                management, and professional development.
+            </p>
+        </article>
+        <article class="project-card">
+            <h3>Leadership</h3>
+            <p>
+                Staff training, team communication,
+                scheduling, and problem solving.
+            </p>
+        </article>
+        <article>
+            <article class="project-card">
+                <h3>Professional Skills</h3>
+                <p>
+                    Organization, teamwork, customer
+                    satisfaction, and operational efficiency.
+                </p>
+            </article>
+        </article>
+    </div>
+</section>
 <footer>
     <p>&copy; 2026 Jolyssa Cortez. All rights reserved.</p>
 </footer>

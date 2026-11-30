@@ -127,7 +127,7 @@ h1, h2 {
 }
 nav a {
     color: #9d174d;
-    text-decoratioon: none;
+    text-decoration: none;
     font-weight: bold;
 }
 nav a:hover {
@@ -311,4 +311,115 @@ nav a:hover {
     #contact form button {
         width: 100%;
     }
+}
+
+/* B2: Dark mode styles */
+body.dark {
+    background-color: #24212a;
+    color: #f5eaf0;
+}
+
+body.dark header {
+    background-color: #302938;
+    color: #ffffff;
+}
+
+body.dark nav {
+    background-color: #393142;
+}
+
+body.dark nav a {
+    color: #ffffff;
+}
+body.dark section {
+    background-color: #302938;
+    color: #f5eaf0;
+}
+
+body.dark .card {
+    background-color: #393142;
+    color: #ffffff;
+}
+
+body.dark footer {
+    background-color: #302938;
+    color: #ffffff;
+}
+
+body.dark input,
+body.dark textarea {
+    background-color: #393142;
+    color: #ffffff;
+    border: 1px solid #d99ab9;
+}
+
+/* B3: Interactive project cards */
+
+.card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box shadow 0.3s ease;
+}
+
+.card.selected {
+    border: 3px solid #d77ca4;
+    box-shadow: 0 5px rgba(215, 124, 164, 0.3);
+    transform: translateY(-5px);
+}
+
+.card-details {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* B4: Interactive skill list */
+
+#skills-list-section {
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+#skill-input {
+    padding: 10px;
+    border: 2px solid #d77ca4;
+    border-radius: 6px;
+    margin: 10px 5px;
+}
+
+#add-skill-button {
+    background-color: #d77ca4;
+    color: white;
+    padding: 10px 15px;
+    border:none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#skill-list li {
+    margin: 12px 0;
+    padding: 10px;
+}
+
+#skill-list button {
+    margin-left: 15px;
+    background-color: #d77ca4;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* B5: Character counter styling */
+
+#character-counter {
+    font-size: 13px;
+    color: #777;
+    margin-top: 5px;
+}
+
+#character-counter.warning {
+    color: red;
+    font-weight: bold;
 }
